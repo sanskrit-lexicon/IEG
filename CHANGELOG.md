@@ -8,6 +8,11 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+### Added
+- **LICENSE file (CC BY-SA 4.0)** (H9260): README (`Licence` row + `Reuse` section) and
+  `CITATION.cff` already declare CC BY-SA 4.0, but the repo carried no LICENSE file —
+  the full CC BY-SA 4.0 legal text is now at the repo root.
+
 ## [0.1.0] - 2026-07-31
 
 ### Added
